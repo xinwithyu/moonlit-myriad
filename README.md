@@ -90,6 +90,9 @@ new_game(seed=123, deck_id="moon", stake=1, challenge="none", endless=False)
   信物碎片拼图、构筑共鸣、宿敌录
 - **往事**：名人堂——每一局的构筑名、结局、战绩、留信
 
+外观和 [CedarToy](https://github.com/Zizuixixiang/cedartoy) 小游戏厅对齐：淡紫粉配色、网格底、方角粗边框和像素字，
+牌桌区做成小游戏机的屏幕。像素字用内联 SVG 画，不加载任何外部字体或图片，手机和电脑都能看。
+
 **不需要服务器。**页面每 5 秒自己重读那个文件，AI 每出一手敲一次 `牌桌`，
 屏幕外的人就看见牌变了。`file://` 打开也一样工作。
 
